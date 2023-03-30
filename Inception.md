@@ -17,6 +17,8 @@ vídeo:
 
 # Velocidad del equipo
 
+[Cálculo de velocidad.xlsx](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/files/11107453/Calculo.de.velocidad.xlsx)
+
 # Restroespectiva
 
 
