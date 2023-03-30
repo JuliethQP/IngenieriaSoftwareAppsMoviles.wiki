@@ -11,4 +11,7 @@
 | HU08 | Asociar tracks con un álbum  | |
 | HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo  |
 
+# Planning poker
+vídeo: 
+
 
