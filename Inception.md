@@ -14,4 +14,6 @@
 # Planning poker
 vídeo: 
 
+#Velocidad del equipo
+
 
