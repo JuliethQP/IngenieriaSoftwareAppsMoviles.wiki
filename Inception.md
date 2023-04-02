@@ -2,7 +2,7 @@
 
 | #HU  | Nombre| Descripción | 
 | ------------- | ------------- | ------------- | 
-| HU01 ](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU01) | Consultar catalogo de álbumes| Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
+| [HU01](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU01) | Consultar catalogo de álbumes| Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
 | HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
 | HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |
 | HU05 | Consultar istado de coleccionistas  | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
