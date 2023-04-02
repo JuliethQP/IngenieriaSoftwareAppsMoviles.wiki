@@ -8,8 +8,8 @@
 | HU05 | Consultar istado de coleccionistas  | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
 | HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales |
 | HU07 | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado |
-| HU08 | Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
-| HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo  |
+| [HU08](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU08) | Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
+| [HU11](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU11) | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo  |
 
 
 # Planning poker
