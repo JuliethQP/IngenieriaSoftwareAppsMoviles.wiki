@@ -11,6 +11,9 @@
 | [HU08](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU08) | Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
 | [HU11](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU11) | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo  |
 
+# Acuerdos y Franjas de reuniones lunes: 
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/ESGZcR3ppZNNryHZ_D3YBLoBwu0uQDJ0mqKq6ys_Ow-N-Q?e=JGchSO
 
 # Weekly Meeting 1: 
 
