@@ -12,13 +12,15 @@
 | [HU11](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/HU11) | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo  |
 
 
-# Planning poker
-vídeo: 
+# Weekly Meeting 1: 
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EcwT8KgTmQVKuZNoFe77otcBsr-gHYbMm4ZSWTTTEqeugg?e=FC54CG
+
 
 # Velocidad del equipo
 
 [Cálculo de velocidad.xlsx](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/files/11107453/Calculo.de.velocidad.xlsx)
 
-# Restroespectiva
+# Restrospectiva
 
 
