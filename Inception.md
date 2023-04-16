@@ -28,7 +28,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_quinchia_uniandes_edu_co/EYE
 [Cálculo de velocidad.xlsx](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/files/11107453/Calculo.de.velocidad.xlsx)
 
 
-#Figma
+# Figma
 url: https://www.figma.com/proto/0mzX6TZ0CSbCPzGb8o4Hjs/Untitled?node-id=2-709&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A709
 
 # Restrospectiva
