@@ -19,6 +19,9 @@ https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/ESG
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EcwT8KgTmQVKuZNoFe77otcBsr-gHYbMm4ZSWTTTEqeugg?e=FC54CG
 
+# Weekly Meeting 2: 
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_quinchia_uniandes_edu_co/EYEOG42SR99Gvr0l_ZTheLYBVVEOxpMIe9FGWNGMmqxTsw?e=guMHNR
 
 # Velocidad del equipo
 
