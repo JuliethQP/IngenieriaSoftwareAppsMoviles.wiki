@@ -33,4 +33,6 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_quinchia_uniandes_edu_co/EYE
 
 # Restrospectiva
 
+https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EZaz_Uc0L7tGojZnBLEQruUBTKM6wSB8x0uFLiqEQBYL-A?e=ZAWzH4
+
 
