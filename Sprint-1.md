@@ -1,3 +1,3 @@
-### Diagramas
+## Diagramas
 
-## Diagrama de contexto
+### Diagrama de contexto
