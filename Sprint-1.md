@@ -1,4 +1,4 @@
-## Diagramas
+## Documento de arquitectura
 
 ### Diagrama de contexto
 
