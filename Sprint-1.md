@@ -61,6 +61,7 @@ Realizar pruebas exploratorias manuales y automatizadas sobre la totalidad de la
 * Llevar a cabo pruebas de extremo a extremo para funcionalidades de la aplicación.
 * Ejecutar pruebas automatizadas en la interfaz gráfica de usuario. 
 * Validar los requerimientos funcionales con base a las historias de usuario definidas en el backlog. 
+* Detectar defectos de forma manual en la aplicación. 
 
 #### 2.2. Duración de la iteración de pruebas : 
 
@@ -91,7 +92,23 @@ Herramientas usadas para realizar pruebas:
 
 #### 2.4 TNT 
 
+|Nivel | Tipo | Técnica | Objetivo | 
+|-- | -- | -- | -- | 
+|Sistema | Funcionales | Manuales | Detectar defectos de forma manual en la aplicación.| 
+|Sistema | Funcionales | Manuales | Validar los requerimientos funcionales con base a las historias de usuario. | 
+|Aceptación | Funcionales | Manuales | Validar los requerimientos funcionales con base a las historias de usuario. | 
+| Sistema  | Positivas | Pruebas e2e automatizadas con Espresso. | Llevar a cabo pruebas de extremo a extremo para funcionalidades de la aplicación.| 
+| Sistema  | Funcionales | Pruebas e2e automatizadas con Espresso. | Llevar a cabo pruebas de extremo a extremo para funcionalidades de la aplicación.| 
+
 #### Distribución de esfuerzo: 
+
+El modelo que se seleccionara para la distribución de esfuerzos es la pirámide de automatización ya que es requerido dedicar el mayor esfuerzo a las pruebas automatizadas y a los niveles de mayor granularidad, esta distribución es la más adecuada de acuerdo al presupuesto con el que contamos.  
+
+![image](https://user-images.githubusercontent.com/54257496/233883577-2dcd0404-2802-4c5d-861c-dc8ed11f5747.png)
+
+De acuerdo a los recursos dados se desarrollan pruebas automatizadas, a través de las herramientas 	mencionadas anteriormente y pruebas exploratorias manuales, como se muestra en el diagrama de Gantt a continuación: 
+
+![image](https://user-images.githubusercontent.com/54257496/233884521-93687122-3d2a-4fa2-9a52-709ec09855c4.png)
 
 ## Weekly Meeting Semana 3: 
 
