@@ -54,7 +54,7 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 2.1.1. Objetivo principal:
 	
-Realizar pruebas automatizadas sobre la totalidad de las funcionalidades definidas previamente, por medio de la verificación y 	validación, enfocándose en la 	detección de errores para garantizar una alta calidad 	de la aplicación en el tiempo y con el presupuesto definido. 
+Realizar pruebas exploratorias manuales y automatizadas sobre la totalidad de las funcionalidades definidas previamente, por medio de la verificación y 	validación, enfocándose en la 	detección de errores para garantizar una alta calidad 	de la aplicación en el tiempo y con el presupuesto definido. 
 
 2.1.2. Objetivos específicos:
 
@@ -64,9 +64,18 @@ Realizar pruebas automatizadas sobre la totalidad de las funcionalidades definid
 
 #### 2.2. Duración de la iteración de pruebas : 
 
+|Iteración No. | Objetivo | Duración | Semana de realización | Esfuerzo |
+|-- | -- | -- | -- | --|
+|1 | Pruebas manuales. | 2 horas. | Semana # 4 | 0.5 horas hombre para cada uno de los testers.|
+|1 | Pruebas e2e con Espresso. | 4 horas. | Semana # 4. | 1 hora hombre para cada uno de los testers.|
+|2| Pruebas manuales.  | 2 horas | Semana # 6 | 0.5 horas hombre para cada uno de los testers.|
+|2 | Pruebas e2e con Espresso.  | 8 horas | Semana # 6 | 2 horas hombre para cada uno de los testers.|
+|3 | Pruebas manuales. | 2 horas | Semana # 8 | 0.5 horas hombre para cada uno de los testers.|
+|3| Pruebas e2e con Espresso. | 8 horas | Semana # 8 | 2 horas hombre para cada uno de los testers.|
+
 #### 2.3. Presupuesto de las pruebas:
 
-* Recursos humanos:
+* Recursos humanos: 
 * Recursos computacionales:
 
 #### 2.4 TNT 
