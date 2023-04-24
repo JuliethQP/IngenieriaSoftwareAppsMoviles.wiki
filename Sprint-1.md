@@ -48,6 +48,8 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 #### 1.7. Modelo de GUI: 
 
+![GUI Vinilos](https://user-images.githubusercontent.com/54257496/233892771-c702dcbf-dc3d-4d3e-a6cc-9d5d857d66e9.png)
+
 ### 2. Contexto de la estrategia de pruebas
 
 #### 2.1. Objetivos: 
