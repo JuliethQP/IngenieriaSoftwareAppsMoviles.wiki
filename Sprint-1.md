@@ -67,8 +67,8 @@ Realizar pruebas exploratorias manuales y automatizadas sobre la totalidad de la
 |Iteración No. | Objetivo | Duración | Semana de realización | Esfuerzo |
 |-- | -- | -- | -- | --|
 |1 | Pruebas manuales. | 2 horas. | Semana # 4 | 0.5 horas hombre para cada uno de los testers.|
-|1 | Pruebas e2e con Espresso. | 4 horas. | Semana # 4. | 1 hora hombre para cada uno de los testers.|
-|2| Pruebas manuales.  | 2 horas | Semana # 6 | 0.5 horas hombre para cada uno de los testers.|
+|1 | Pruebas e2e con Espresso. | 8 horas. | Semana # 4. | 2 horas hombre para cada uno de los testers.|
+|2 | Pruebas manuales.  | 2 horas | Semana # 6 | 0.5 horas hombre para cada uno de los testers.|
 |2 | Pruebas e2e con Espresso.  | 8 horas | Semana # 6 | 2 horas hombre para cada uno de los testers.|
 |3 | Pruebas manuales. | 2 horas | Semana # 8 | 0.5 horas hombre para cada uno de los testers.|
 |3| Pruebas e2e con Espresso. | 8 horas | Semana # 8 | 2 horas hombre para cada uno de los testers.|
@@ -76,7 +76,18 @@ Realizar pruebas exploratorias manuales y automatizadas sobre la totalidad de la
 #### 2.3. Presupuesto de las pruebas:
 
 * Recursos humanos: 
+Para la ejecución de las pruebas se tendrán 4 testers seniors, los cuales tendrán disponibilidad de 6 semanas, con 2.5 horas por persona para cada iteración, es decir 30 horas en total.
+
 * Recursos computacionales:
+
+Se cuenta con 4 máquinas destinadas para realizar las pruebas, las cuales cuentan con: 
+
+* Cada uno con 16 gb de RAM, 1Tb de disco duro ssd, procesador intel core 7- 10ma generación. 
+* OS: Windows 11, Browsers: Chrome 106.0.52.49.119, Mozilla Firefox 107.0.1 y View Point: 1920 x 1080  
+
+Herramientas usadas para realizar pruebas: 
+
+* Espresso Versión 2.2.1
 
 #### 2.4 TNT 
 
