@@ -5,7 +5,13 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/ETP
 
 ### Contexto del problema:
 
+Se desea desarrollar la versión móvil de la aplicación Vinilos, en la cual tanto visitantes como coleccionistas puedan observar álbumes, artistas y canciones y que de igual manera los coleccionistas puedan agregar y crear nuevos álbumes a su colección.  
+
 ### Requerimientos:
+
+Los requerimientos a desarrollar se pueden observar en el backlog, accediendo a este link:
+
+https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Inception
 
 ### Estrategia de arquitectura: 
 
@@ -16,9 +22,22 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/ETP
 
 ### 1. Aplicación bajo pruebas:
 
-#### 1.1. Nombre aplicación: Vinilos
+#### 1.1. Nombre aplicación: 
+Vinilos
 #### 1.2. Descripción: 
+Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con su detalle, lista de canciones, artistas y coleccionistas, y así mismo cuando se acceda como coleccionista, estos puedan crear un álbum, añadir canciones a sus álbumes y agregar álbumes favoritos a sus listas. 
+
 #### 1.3. Funcionalidades Core:
+
+* Crear álbum como coleccionista.
+* Visualizar lista de álbumes como visitante.
+* Visualizar lista de canciones como visitante.
+* Visualizar lista de artistas como visitante.
+* Visualizar detalle de un álbum como visitante.
+* Visualizar detalle de un coleccionista como visitante. 
+* Asociar tracks a un álbum como coleccionista.
+* Agregar álbum a la lista como coleccionista. 
+
 #### 1.4. Diagrama de arquitectura: 
 
 #### 1.5. Diagrama de contexto: 
