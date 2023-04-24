@@ -48,11 +48,19 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 #### 1.7. Modelo de GUI: 
 
-## Weekly Meeting Semana 3: 
-
 ### 2. Contexto de la estrategia de pruebas
 
 #### 2.1. Objetivos: 
+
+2.1.1. Objetivo principal:
+	
+Realizar pruebas automatizadas sobre la totalidad de las funcionalidades definidas previamente, por medio de la verificación y 	validación, enfocándose en la 	detección de errores para garantizar una alta calidad 	de la aplicación en el tiempo y con el presupuesto definido. 
+
+2.1.2. Objetivos específicos:
+
+* Llevar a cabo pruebas de extremo a extremo para funcionalidades de la aplicación.
+* Ejecutar pruebas automatizadas en la interfaz gráfica de usuario. 
+* Validar los requerimientos funcionales con base a las historias de usuario definidas en el backlog. 
 
 #### 2.2. Duración de la iteración de pruebas : 
 
@@ -64,5 +72,7 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 #### 2.4 TNT 
 
 #### Distribución de esfuerzo: 
+
+## Weekly Meeting Semana 3: 
 
 https://uniandes-my.sharepoint.com/personal/m_guapacha_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fm%5Fguapacha%5Funiandes%5Fedu%5Fco%2FDocuments%2FWeekly%20S3%2Emp4&ga=1
