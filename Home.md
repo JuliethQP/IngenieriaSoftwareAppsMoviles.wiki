@@ -8,7 +8,7 @@
 |Julieth Quinchia | j.quinchia@uniandes.edu.co|
 
 ### Reunión semana 3
-https://uniandes-my.sharepoint.com/personal/m_guapacha_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fm%5Fguapacha%5Funiandes%5Fedu%5Fco%2FDocuments%2FWeekly%20S3%2Emp4&ga=1
+https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-1#weekly-meeting-semana-3
 
 ### Reunión semana 4
 * parte 1: https://uniandes-my.sharepoint.com/:v:/g/personal/j_quinchia_uniandes_edu_co/EWK0QMaDEiBHqdr2xAyDNgQBSay1laiOm6CR3TM9gjCMDQ?e=uf7D4M
