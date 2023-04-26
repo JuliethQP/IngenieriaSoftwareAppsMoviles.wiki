@@ -7,3 +7,7 @@
 |Crhistian Mauricio Suárez Garnica | c.suarezg@uniandes.edu.co |
 |Julieth Quinchia | j.quinchia@uniandes.edu.co|
 
+Reunión semana 3
+
+Reunión semana 4
+
