@@ -46,6 +46,8 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 #### 1.6 Modelo de datos:
 
+![Diagrama_de_clases_Vynils](https://user-images.githubusercontent.com/98714375/235287051-51aaf991-1082-4b91-baec-be4d3f8d11f9.jpeg)
+
 #### 1.7. Modelo de GUI: 
 
 ![GUI Vinilos](https://user-images.githubusercontent.com/54257496/233892771-c702dcbf-dc3d-4d3e-a6cc-9d5d857d66e9.png)
