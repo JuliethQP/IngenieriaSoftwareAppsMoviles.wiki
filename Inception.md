@@ -35,4 +35,8 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_quinchia_uniandes_edu_co/EYE
 
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EZaz_Uc0L7tGojZnBLEQruUBTKM6wSB8x0uFLiqEQBYL-A?e=ZAWzH4
 
+Enlace a Miro:
+
+https://miro.com/app/board/uXjVMQYd3cQ=/?share_link_id=901356960629
+
 
