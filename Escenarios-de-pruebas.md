@@ -1,5 +1,5 @@
 ## Escenarios
-Se seleccionaron 20 escenarios para realizar pruebas para el Sprint 1
+Se seleccionaron 6 escenarios para realizar pruebas para el Sprint 1
 |Id Escenario| Funcionalidad | Escenario | Tipo de Escenario |
 |-| ------------- | ------------- | ------------- |
 |1| Consultar catalogo de álbumes | **Botón de Visitante redirige a su pantalla principal:** Ingresar a la aplicación, clic en botón Visitantes, sale exitosamente pantalla con botones de Álbumes, Artistas y Coleccionistas. | Positivo |
