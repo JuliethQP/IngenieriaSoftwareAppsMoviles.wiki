@@ -15,9 +15,6 @@ https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Inception
 
 ### Estrategia de arquitectura: 
 
-### Diagrama de contexto
-![contexto](https://user-images.githubusercontent.com/60898371/233876624-dcb12be6-b390-4de8-a00b-402a16daea1c.png)
-
 ## Estrategia de pruebas
 
 ### 1. Aplicación bajo pruebas:
