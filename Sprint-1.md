@@ -13,6 +13,12 @@ Los requerimientos a desarrollar se pueden observar en el backlog, accediendo a 
 
 https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Inception
 
+#### Documento:
+
+Los diagramas de arquitectura relacionados con la aplicación móvil se encuentran en el siguiente documento:
+
+[Documento_arquitectura_entrega_1_grupo_13.docx](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/files/11363335/Documento_arquitectura_entrega_1_grupo_13.docx)
+
 ### Estrategia de arquitectura: 
 
 ## Estrategia de pruebas
@@ -43,15 +49,19 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 ![contexto](https://user-images.githubusercontent.com/60898371/233876624-dcb12be6-b390-4de8-a00b-402a16daea1c.png)
 
-#### Diagrama paquetes 
+#### 1.6. Diagrama de paquetes:
 Hace referencia al sprint 1, en el que se implementa la HU01 y la HU03
 ![diagrama paquetes parte](https://user-images.githubusercontent.com/60898371/235389184-f2f7614e-bf20-468e-a339-4b4f1c6775c6.png)
 
-#### 1.6 Modelo de datos:
+#### 1.7. Modelo de datos:
 
 ![Diagrama_de_clases_Vynils](https://user-images.githubusercontent.com/98714375/235287051-51aaf991-1082-4b91-baec-be4d3f8d11f9.jpeg)
 
-#### 1.7. Modelo de GUI: 
+#### 1.8. Diagrama de despliegue:
+
+![despliegue](https://user-images.githubusercontent.com/98714375/235403261-5dd90eef-443b-4208-9653-f25a140da1e5.png)
+
+#### 1.9. Modelo de GUI: 
 
 ![GUI Vinilos](https://user-images.githubusercontent.com/54257496/233892771-c702dcbf-dc3d-4d3e-a6cc-9d5d857d66e9.png)
 
