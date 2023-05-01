@@ -44,7 +44,9 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 ![contexto](https://user-images.githubusercontent.com/60898371/233876624-dcb12be6-b390-4de8-a00b-402a16daea1c.png)
 
-#### Diagrama paquetes
+#### Diagrama paquetes 
+Hace referencia al sprint 1, en el que se implementa la HU01 y la HU03
+![diagrama paquetes parte](https://user-images.githubusercontent.com/60898371/235389184-f2f7614e-bf20-468e-a339-4b4f1c6775c6.png)
 
 #### 1.6 Modelo de datos:
 
