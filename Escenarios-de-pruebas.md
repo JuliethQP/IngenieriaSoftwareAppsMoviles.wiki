@@ -6,5 +6,18 @@ Se seleccionaron 6 escenarios para realizar pruebas para el Sprint 1
 |2| HU01 Consultar catalogo de álbumes | **Botón de Álbumes redirige a su listado:** Ingresar a la aplicación, clic en botón Visitantes, clic en álbumes, redirección exitosa al listado de álbumes. | Positivo|
 |3| HU01 Consultar catalogo de álbumes | **Flecha de atrás redirige correctamente:** Ingresar a la aplicación, clic en botón Visitantes, clic en álbumes, redirección exitosa al listado de álbumes, clic en flecha atrás, redirige a pantalla principal de visitante, clic en fecha de atrás, redirige a pantalla principal. | Positivo |
 |4| HU03 Consultar el listado de artistas | **Botón de Visitante redirige a su pantalla principal:** Ingresar a la aplicación, clic en botón Visitantes, sale exitosamente pantalla con botones de Álbumes, Artistas y Coleccionistas. | Positivo |
-|5| HU03 Consultar el listado de artistas |  **Botón de Ártistas redirige a su listado:** Ingresar a la aplicación, clic en botón Visitantes, clic en artistas, redirección exitosa al listado de artistas.  | Positivo|
+|5| HU03 Consultar el listado de artistas |  **Botón de Artistas redirige a su listado:** Ingresar a la aplicación, clic en botón Visitantes, clic en artistas, redirección exitosa al listado de artistas.  | Positivo|
 |6| HU03 Consultar el listado de artistas | **Flecha de atrás redirige correctamente:** Ingresar a la aplicación, clic en botón Visitantes, clic en álbumes, redirección exitosa al listado de álbumes, clic en flecha atrás, redirige a pantalla principal de visitante, clic en fecha de atrás, redirige a pantalla principal. | Positivo |
+|7| La aplicación se ejecuta con varias apps abiertas | Ingresar a la aplicación, teniendo varias aplicaciones abiertas, comprobando que esta siga funcionando. | Positivo |
+
+## Pruebas manuales
+
+|Id Escenario| Evidencia |
+|-| ------------- | 
+|1| https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EVgUqMoG059BiY31GKiMBRoBVUbmkZy1NykgMcgVdVGN0Q?e=ERtCjd |
+|2| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EcwVUfokjF5HnJur8qYYfyABfQo2CsC-lBI-0-2uqMsc2Q?e=pbuOeX) |
+|3| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/Ee3SF2zm9ChEry2E5YITVUcBcjXvqnC0FGOcirGfJXL6zQ?e=V32wzT) |
+|4| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EVgUqMoG059BiY31GKiMBRoBVUbmkZy1NykgMcgVdVGN0Q?e=ERtCjd) |
+|5| [HU05 Consultar catalogo de álbumes](https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/ESt8U6QCIGlCkg0wYsp_hPMBaGjdXL2sdhSJUXMG9ShBMQ?e=jJfQIZ) |
+|6| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EVbNz21k665AsbGOUSHsBn4BclymIGdG7UyK3cUbqt0ohg?e=OBibVO) |
+|7| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EZZ05s4dhjJNtvux-0TF3wgBMWltNXFCjmS19lZIA3ORRQ?e=fAkcze) |
