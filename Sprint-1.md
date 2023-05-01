@@ -17,7 +17,7 @@ https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Inception
 
 Los diagramas de arquitectura relacionados con la aplicación móvil se encuentran en el siguiente documento:
 
-[Documento_arquitectura_entrega_1_grupo_13.docx](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/files/11363335/Documento_arquitectura_entrega_1_grupo_13.docx)
+[Documento_arquitectura_sprint_1_grupo_13.docx](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/files/11363335/Documento_arquitectura_entrega_1_grupo_13.docx)
 
 ### Estrategia de arquitectura: 
 
