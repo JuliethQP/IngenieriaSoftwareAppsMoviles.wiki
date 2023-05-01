@@ -44,6 +44,8 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 ![contexto](https://user-images.githubusercontent.com/60898371/233876624-dcb12be6-b390-4de8-a00b-402a16daea1c.png)
 
+#### Diagrama paquetes
+
 #### 1.6 Modelo de datos:
 
 ![Diagrama_de_clases_Vynils](https://user-images.githubusercontent.com/98714375/235287051-51aaf991-1082-4b91-baec-be4d3f8d11f9.jpeg)
