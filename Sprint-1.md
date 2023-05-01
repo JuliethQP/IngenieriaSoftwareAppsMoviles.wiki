@@ -37,7 +37,7 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 #### 1.4. Diagrama de arquitectura: 
 
-![arquitectura](https://user-images.githubusercontent.com/98714375/235400648-bfeb3f6d-f70b-4332-8bbf-d5406a64acb1.jpg)
+![arquitectura](https://user-images.githubusercontent.com/98714375/235401219-c2f4ce1d-d0a7-49b4-843f-708eed341a6d.png)
 
 #### 1.5. Diagrama de contexto: 
 
