@@ -1,6 +1,10 @@
 ### Apk
 https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EcVvd1df2f1Lr2zTEm0vryABWTwoxo8opjerzZON1INR1w?e=C8FS6u
 
+Retrospectiva iteración 1:
+
+https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
+
 ## Documento de arquitectura
 
 ### Contexto del problema:
