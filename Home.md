@@ -10,7 +10,9 @@
 ### Retrospectiva iteración 1: 
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
 
-### Reunión semana 6
+### Weekly Semana 6
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EWnaUBCSa7hCkrtxeIWCKSsBFo2BUA23drOx14RNWG6xtA?e=17OaeW
 
 ### Bitácora Semana 5
 https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EWE41i7tjDVIlfo_MQos2hcBmWloFa68wfjkbmqxJW3h7A?e=USSLvN
