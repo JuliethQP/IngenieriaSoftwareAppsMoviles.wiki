@@ -1,5 +1,12 @@
 ### Micro - optimizaciones
 
+### Gráfica de velocidad: 
+
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/4fe3e389-ad49-405d-9f30-39022d03b6bf)
+
+ Se tomó como base la siguiente plantilla para realizar el burndown chart: 
+https://docs.google.com/spreadsheets/d/15mfILU4ymZid0UKYsWq8JhHZfA6G7RRJHQtaTlaU3Aw/edit?usp=sharing
+
 ### Apk
 https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EcVvd1df2f1Lr2zTEm0vryABWTwoxo8opjerzZON1INR1w?e=C8FS6u
 
@@ -57,6 +64,7 @@ Aplicación móvil enfocada en que visitantes puedan ver listas de álbumes con 
 
 #### 1.6. Diagrama de paquetes:
 Hace referencia al sprint 1, en el que se implementa la HU01 y la HU03
+
 ![diagrama paquetes parte](https://user-images.githubusercontent.com/60898371/235389184-f2f7614e-bf20-468e-a339-4b4f1c6775c6.png)
 
 #### 1.7. Modelo de datos:
