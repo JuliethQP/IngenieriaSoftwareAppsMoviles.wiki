@@ -22,6 +22,7 @@ En este dispositivo se evidencia un aumento lineal de memoria, que durante la pr
 En este dispositivo se evidencia un aumento de memoria en la apertura de la aplicación que después desciende y mantiene un aumento lineal conforme la misma es usado, a nivel de memoria ahora vemos un uso con picos de 35%, el cual oscila entre 20% a 35%, teniendo un comportamiento asociado a la ejecución de eventos en la misma aplicación y finalmente un consumo de energía aumentado, respecto a los otros dispositivos. 
 
 ### 2. Resultados posterior optimizaciones:
+Para este segundo sprint de desarrollo se aplicaron las micro optimizaciones orientadas al uso de cache en el dispositivo, teniendo como resultado el siguiente perfilamiento.
 
 #### 2.1. SAMSUNG GALAXY S22 ULTRA
 #### 2.2. SAMSUNG GALAXY A32
