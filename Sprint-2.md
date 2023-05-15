@@ -9,7 +9,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EWn
 
 ## Pruebas realizadas con Espresso: 
 
-Primero se definen los escenarios de pruebas a realizar sobre cada una de las pantallas generadas, explorando que cada uno de los botones redirecciones a sus respectivas pantallas, y que también los botones para dirigirse a las pantallas de atrás sean realizadas con éxito. 
+Después de realizar la estrategia de pruebas, que se encuentra en el Sprint 1, se definen los escenarios de pruebas a realizar sobre cada una de las pantallas generadas, explorando que cada uno de los botones redirecciones a sus respectivas pantallas, y que también los botones para dirigirse a las pantallas de atrás sean realizadas con éxito. 
 
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/89783015-8b1c-468a-8df9-dd340baa9fe2)
 
