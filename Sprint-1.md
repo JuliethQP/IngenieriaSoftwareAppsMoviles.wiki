@@ -1,6 +1,17 @@
-### Micro - optimizaciones
+### Reflexión de la estimación de la iteración 1: 
 
-### Gráfica de velocidad: 
+Durante la iteración 1 del proyecto, realizamos una estimación cuidadosa y detallada de las tareas que teníamos que completar, asignando antes en la etapa de inception puntos de historias de usuario a cada HU, tomando como base la historia HU06 Consultar información detallada de un coleccionista, teniendo en cuenta las siguientes tareas:
+
+* Diseño de mockup
+* Integración con API
+* Creación vistas frontend
+* Estrategia de pruebas
+
+Inicialmente se tenía planeada una HU para este Sprint, pero debido a que algunas tareas se completaron más rápido de lo esperado, se incluyó otra historia de usuario, siendo entonces para esta HU01 y HU03, Consultar listado de álbumes y de artistas respectivamente. Una de las actividades que se gastó menos tiempo del esperado fue la aplicación de la estrategia de pruebas, ya que para este sprint solo se incluyeron pruebas manuales. 
+
+En retrospectiva, el primer sprint del proyecto fue una oportunidad valiosa para aprender. Aprendimos la importancia de hacer estimaciones realistas al determinar el tiempo y la dificultad de las tareas, pero también reconocimos que pueden surgir imprevistos durante el desarrollo del proyecto. En el futuro, aplicaremos estas lecciones para mejorar la planificación y estimación de los siguientes sprints.
+
+### Gráfica de velocidad Iteración 1: 
 
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/4fe3e389-ad49-405d-9f30-39022d03b6bf)
 
