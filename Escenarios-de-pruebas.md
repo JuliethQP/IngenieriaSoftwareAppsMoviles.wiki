@@ -21,3 +21,7 @@ Se seleccionaron 6 escenarios para realizar pruebas para el Sprint 1
 |5| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/ESt8U6QCIGlCkg0wYsp_hPMBaGjdXL2sdhSJUXMG9ShBMQ?e=jJfQIZ) |
 |6| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EVbNz21k665AsbGOUSHsBn4BclymIGdG7UyK3cUbqt0ohg?e=OBibVO) |
 |7| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EZZ05s4dhjJNtvux-0TF3wgBMWltNXFCjmS19lZIA3ORRQ?e=fAkcze) |
+
+## Pruebas automatizadas
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/a77a52fc-0fb3-4354-ad83-39079f9842a1)
+
