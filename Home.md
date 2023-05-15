@@ -7,18 +7,18 @@
 |Crhistian Mauricio Suárez Garnica | c.suarezg@uniandes.edu.co |
 |Julieth Quinchia | j.quinchia@uniandes.edu.co|
 
-### Reunión semana 3
-https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-1#weekly-meeting-semana-3
+### Retrospectiva iteración 1: 
+https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
+
+### Bitácora Semana 5
+https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EWE41i7tjDVIlfo_MQos2hcBmWloFa68wfjkbmqxJW3h7A?e=USSLvN
 
 ### Reunión semana 4
 https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EYiWpICAQ8dMgQFnRSYJH0UBF7aDlDqdDm3j19PMFyIqzw?e=MYBq66
 
-### Retrospectiva iteración 1: 
-
-https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
+### Reunión semana 3
+https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-1#weekly-meeting-semana-3
 
 ### Api heroku
- https://back-vynils-group-13.herokuapp.com
+https://back-vynils-group-13.herokuapp.com
 
-### Bitácora Semana 5
-https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EWE41i7tjDVIlfo_MQos2hcBmWloFa68wfjkbmqxJW3h7A?e=USSLvN
