@@ -34,6 +34,10 @@ En este dispositivo se evidencia al aplicar las micro optimizaciones un aumento 
 #### 2.2. SAMSUNG GALAXY A32
 <img width="1788" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 23 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/4ebc9cf1-d82a-40a2-91ca-f218d0589a97">
 
+En este dispositivo evidenciamos que el consumo de energía se regulo, respecto a la prueba anterior y luego de un aumento inicial de memoria mantiene constante el aumento de la misma, con una menor pendiente respecto a la prueba anterior, por parte de la CPU se tuvo un aumento en el pico máximo llegando al 39% de utilización de la misma.
+
 #### 2.3. XIAOMI REDMI NOTE 7
 <img width="1792" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 36 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/75393d4a-df77-4016-a363-21a41d4e6d15">
+
+En este dispositivo se evidencia una disminución en el consumo de energía, así como una gráfica que representa un aumento constate de la memoria, a nivel de CPU se paso a tener un pico de 30% lo que representa una disminución de 5 puntos porcentuales, en general, es posible concluir que en este dispositivo en especifico es donde mayor se evidencia las optimizaciones realizadas.
 
