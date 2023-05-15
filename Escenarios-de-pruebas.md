@@ -10,7 +10,7 @@ Se seleccionaron 6 escenarios para realizar pruebas para el Sprint 1
 |6| HU03 Consultar el listado de artistas | **Flecha de atrás redirige correctamente:** Ingresar a la aplicación, clic en botón Visitantes, clic en álbumes, redirección exitosa al listado de álbumes, clic en flecha atrás, redirige a pantalla principal de visitante, clic en fecha de atrás, redirige a pantalla principal. | Positivo |
 |7| HU05 | Botón de Coleccionistas redirige a su listado: Ingresar a la aplicación, clic en botón Visitantes, clic en coleccionistas, redirección exitosa al listado de coleccionistas. | Positivo |
 |8| HU05 | Flecha de atrás redirige correctamente: Ingresar a la aplicación, clic en botón Visitantes, clic en coleccionistas, redirección exitosa al listado de coleccionistas, clic en flecha atrás, redirige a pantalla principal de visitante, clic en fecha de atrás, redirige a pantalla principal | Positivo |
-|9| HU05 | Botón de Coleccionista redirige a su pantalla: Ingresar a la aplicación, clic en botón Coleccionista, redirección exitosa a la pantalla principal de coleccionista | Positivo |
+|9| HU07 | Botón de Coleccionista redirige a su pantalla: Ingresar a la aplicación, clic en botón Coleccionista, redirección exitosa a la pantalla principal de coleccionista | Positivo |
 
 ## Pruebas manuales
 
