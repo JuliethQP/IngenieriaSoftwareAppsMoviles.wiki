@@ -4,7 +4,7 @@
 
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/4fe3e389-ad49-405d-9f30-39022d03b6bf)
 
- Se tomó como base la siguiente plantilla para realizar el burndown chart: 
+Se tomó como base la siguiente plantilla para realizar el burndown chart: 
 https://docs.google.com/spreadsheets/d/15mfILU4ymZid0UKYsWq8JhHZfA6G7RRJHQtaTlaU3Aw/edit?usp=sharing
 
 ### Apk
@@ -144,3 +144,6 @@ De acuerdo a los recursos dados se desarrollan pruebas automatizadas, a través 
 ## Weekly Meeting Semana 3: 
 
 https://uniandes-my.sharepoint.com/personal/m_guapacha_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fm%5Fguapacha%5Funiandes%5Fedu%5Fco%2FDocuments%2FWeekly%20S3%2Emp4&ga=1
+
+### Reunión semana 4
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EYiWpICAQ8dMgQFnRSYJH0UBF7aDlDqdDm3j19PMFyIqzw?e=MYBq66
