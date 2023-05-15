@@ -29,6 +29,8 @@ Es importante indicar que las micro optimizaciones fueron realizadas para las fu
 #### 2.1. SAMSUNG GALAXY S22 ULTRA
 <img width="1772" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 02 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3cdc15e8-4127-4cbb-a14c-48cbe5efc14f">
 
+En este dispositivo se evidencia al aplicar las micro optimizaciones un aumento en el uso de enrgía al abrir la aplicación, la CPU mantiene su consumo habitual, ya a nivel de memoria se evidencia que el aumento de memoria se da en los primeros instantes (el aumento asociado a la prueba anterior) de uso de la aplicación y se mantiene constante hasta que se intentan abrir las nuevas funcionalidades, se llaga un pico de 245MB, iniciando en 100MB.
+
 #### 2.2. SAMSUNG GALAXY A32
 <img width="1788" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 23 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/4ebc9cf1-d82a-40a2-91ca-f218d0589a97">
 
