@@ -25,5 +25,6 @@ Se seleccionaron 6 escenarios para realizar pruebas para el Sprint 1
 |7| (https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EZZ05s4dhjJNtvux-0TF3wgBMWltNXFCjmS19lZIA3ORRQ?e=fAkcze) |
 
 ## Pruebas automatizadas
+Se realizan pruebas automatizas de los escenarios de prueba con id 1,2,3,4,5,6,7
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/89783015-8b1c-468a-8df9-dd340baa9fe2)
 
