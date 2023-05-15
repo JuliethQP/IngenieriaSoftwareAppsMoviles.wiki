@@ -3,8 +3,17 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EQr
 ### Bitácora Semana 5
 https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EWE41i7tjDVIlfo_MQos2hcBmWloFa68wfjkbmqxJW3h7A?e=USSLvN
 
+## Pruebas realizadas con Espresso: 
 
-## Perfilamiento
+Primero se definen los escenarios de pruebas a realizar sobre cada una de las pantallas generadas, explorando que cada uno de los botones redirecciones a sus respectivas pantallas, y que también los botones para dirigirse a las pantallas de atrás sean realizadas con éxito. 
+
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/89783015-8b1c-468a-8df9-dd340baa9fe2)
+
+Se observa entonces los anteriores resultados exitosos para los escenarios  con id 1,2,3,4,5,6,7 establecidos en https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Escenarios-de-pruebas
+
+Se determina que las pruebas son exitosas para la navegación de la aplicación. 
+
+## Micro optimizaciones y Perfilamiento
 
 ### 1. Resultados previos optimizaciones:
 
