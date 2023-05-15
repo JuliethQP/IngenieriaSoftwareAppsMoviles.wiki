@@ -24,6 +24,14 @@ En este dispositivo se evidencia un aumento de memoria en la apertura de la apli
 ### 2. Resultados posterior optimizaciones:
 Para este segundo sprint de desarrollo se aplicaron las micro optimizaciones orientadas al uso de cache en el dispositivo, teniendo como resultado el siguiente perfilamiento.
 
+Es importante indicar que las micro optimizaciones fueron realizadas para las funcionalidades realizadas en el sprint pasado, sin embargo, este sprint trae nuevas funcionalidades que se tienen en cuenta dentro del Profiler.
+
 #### 2.1. SAMSUNG GALAXY S22 ULTRA
+<img width="1772" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 02 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3cdc15e8-4127-4cbb-a14c-48cbe5efc14f">
+
 #### 2.2. SAMSUNG GALAXY A32
+<img width="1788" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 23 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/4ebc9cf1-d82a-40a2-91ca-f218d0589a97">
+
 #### 2.3. XIAOMI REDMI NOTE 7
+<img width="1792" alt="Captura de pantalla 2023-05-14 a la(s) 8 42 36 p m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/75393d4a-df77-4016-a363-21a41d4e6d15">
+
