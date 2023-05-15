@@ -3,6 +3,10 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EQr
 ### Bitácora Semana 5
 https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EWE41i7tjDVIlfo_MQos2hcBmWloFa68wfjkbmqxJW3h7A?e=USSLvN
 
+### Weekly Semana 6
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EWnaUBCSa7hCkrtxeIWCKSsBFo2BUA23drOx14RNWG6xtA?e=17OaeW
+
 ## Pruebas realizadas con Espresso: 
 
 Primero se definen los escenarios de pruebas a realizar sobre cada una de las pantallas generadas, explorando que cada uno de los botones redirecciones a sus respectivas pantallas, y que también los botones para dirigirse a las pantallas de atrás sean realizadas con éxito. 
