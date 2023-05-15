@@ -18,9 +18,6 @@ En retrospectiva, el primer sprint del proyecto fue una oportunidad valiosa para
 Se tomó como base la siguiente plantilla para realizar el burndown chart: 
 https://docs.google.com/spreadsheets/d/15mfILU4ymZid0UKYsWq8JhHZfA6G7RRJHQtaTlaU3Aw/edit?usp=sharing
 
-### Apk
-https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EcVvd1df2f1Lr2zTEm0vryABWTwoxo8opjerzZON1INR1w?e=C8FS6u
-
 ### Retrospectiva iteración 1:
 
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
