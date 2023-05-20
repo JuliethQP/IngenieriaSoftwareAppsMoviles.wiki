@@ -1,6 +1,11 @@
+
+
+https://docs.google.com/spreadsheets/d/1NX8J4ClbVUBL2hkKrOqq89JhO3l94HS7mIj3TvHa6i8/edit?usp=sharing
+
 ### Retrospectiva Sprint 2
 
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EafHXGKamOVCpAJtmz8XuesBuxB8x-vCcHq9wzDlyrFxUA?e=xF4hGv
+
 ### Apk semana 6
 https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EQri5MxYn9JHm4z1s2CkLF0BpCWD5dosqkbD9UF7X-jWtQ?e=zskcN0
 ### Bitácora Semana 5
