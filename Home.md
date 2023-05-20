@@ -13,6 +13,10 @@ https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EZE
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EUUGHuianyNEj0_qiV_ak64BQdDgZ2OF8OLShBt36ty_jw?e=1SoSTz
 
+### Retrospectiva Sprint 2: 
+
+https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EafHXGKamOVCpAJtmz8XuesBuxB8x-vCcHq9wzDlyrFxUA?e=xF4hGv
+
 ### Retrospectiva iteración 1: 
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
 
