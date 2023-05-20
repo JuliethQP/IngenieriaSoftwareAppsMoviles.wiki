@@ -7,6 +7,12 @@
 |Crhistian Mauricio Suárez Garnica | c.suarezg@uniandes.edu.co |
 |Julieth Quinchia | j.quinchia@uniandes.edu.co|
 
+### Weekly y Bitácora Semana 7: 
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EZERgTKOfAZDtzyZOPiiBkMBzYtXE0LCvoUZgK7kqvyuHw?e=Rb26SB
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EUUGHuianyNEj0_qiV_ak64BQdDgZ2OF8OLShBt36ty_jw?e=1SoSTz
+
 ### Retrospectiva iteración 1: 
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_guapacha_uniandes_edu_co/EW6NxvfGJSpMhE82ZU4nuvsBmXGyr7AGnoaDmwTAe0Mrow?e=TDz9HW
 
