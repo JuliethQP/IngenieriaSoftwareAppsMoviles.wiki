@@ -1,4 +1,29 @@
+### Reflexión de la estimación de la iteración 2: 
 
+Durante la iteración 2 del proyecto, se mantuvo la estimación de las tareas que teníamos que completar propuesta en la iteración 1 y en la etapa de inception, teniendo en cuenta las siguientes subtareas:
+
+* Diseño de mockup
+* Integración con API
+* Creación vistas frontend
+* Estrategia de pruebas
+
+Se establecieron las siguientes historias de usuario para este Sprint: 
+
+* HU01 Consultar catálogo de álbumes
+* HU02 Consultar la información detallada de un álbum
+* HU03 Consultar el listado de artistas
+* HU05 Consultar listado de coleccionistas
+* HU07 Crear álbum
+
+Teniendo en cuenta que durante el primer Sprint se desarrollaron dos Historias de Usuario, se establecieron que para este Sprint se realizaran las otras tres HU, más las pruebas extremo a extremo, pero debido a que no tuvimos en cuenta muchas de las optimizaciones y modificaciones propuestas para implementar en el desarrollo, no contamos con el tiempo suficiente para realizar todas las historias de usuario, por lo cual se realizaron cuatro en total, y una de estas, HU07, quedó pendiente para algunos ajustes para el próximo sprint. Esto generó que una de las HU, HU02 no se pudiera realizar en este Sprint. 
+
+En retrospectiva, durante el segundo sprint se tuvo varios impedimentos, especificamente relacionados con el tiempo estimado versus el ejecutado, sin embargo se aprendió de esto y se propone una mejor planeación de tiempo para el siguiente Sprint.
+
+### Gráfica de velocidad Iteración 2: 
+
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/dfba2487-3443-4614-84d2-49fbf67aed4a)
+
+Se tomó como base la siguiente plantilla para realizar el burndown chart: 
 
 https://docs.google.com/spreadsheets/d/1NX8J4ClbVUBL2hkKrOqq89JhO3l94HS7mIj3TvHa6i8/edit?usp=sharing
 
