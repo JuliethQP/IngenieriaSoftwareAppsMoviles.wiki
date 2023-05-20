@@ -1,1 +1,2 @@
-Sprint 3
+### Weekly y Bitácora Semana 7: 
+
