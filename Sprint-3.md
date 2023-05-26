@@ -11,3 +11,12 @@ Modificar los callbacks por código secuencial
 Modificar los llamados a funciones de red
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/3fd713ba-2199-4b8e-a2e4-5dd9a46f1cc6)
 
+### Caching :  Las estructuras permiten optimizar el uso de recursos para representar las colecciones de datos
+1. Mejora el rendimiento 
+2. Ahorra recursos 
+3. permite trabajar sin conexión
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/e618c43c-939a-4bf0-b28a-053c509ee93d)
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/7d297aa2-2a3e-4571-adcf-da57a2f0cc24)
+
+
+
