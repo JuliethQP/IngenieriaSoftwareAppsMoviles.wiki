@@ -16,6 +16,7 @@ Modificar los llamados a funciones de red
 2. Ahorra recursos 
 3. permite trabajar sin conexión
 Va permitir si no hay conexion a internet se conecte  con los daos de cache para ofrecer una experiencia fuera de línea
+5. va ser más rapido consultar los datos
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/e618c43c-939a-4bf0-b28a-053c509ee93d)
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/7d297aa2-2a3e-4571-adcf-da57a2f0cc24)
 
