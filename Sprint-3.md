@@ -28,7 +28,7 @@ después:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c55daaba-795c-4597-bfc4-365543bb1255)
 
 ### Accesibilidad
-antes 
+antes:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/512e62f9-ce44-437f-a491-f58f85cb0531)
 después se realiza las correcciones por ejemplo:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/b38c403c-3bb5-493e-85f0-c7fbdf2b9947)
