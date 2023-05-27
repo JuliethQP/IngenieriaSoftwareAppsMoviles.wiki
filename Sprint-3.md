@@ -18,5 +18,23 @@ Modificar los llamados a funciones de red
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/e618c43c-939a-4bf0-b28a-053c509ee93d)
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/7d297aa2-2a3e-4571-adcf-da57a2f0cc24)
 
+### Micro optimizaciones aplicadas
+Se realiza una inspección y se encuentra los siguiente:
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c190a969-463b-44d4-8eb8-fcdffc21c714)
+
+Se mejoran los ciclos usando menos variables de corta vida: antes
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/99421b51-a1dc-4db1-a2fd-044eb9ce1b66)
+después:
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c55daaba-795c-4597-bfc4-365543bb1255)
+
+### Accesibilidad
+antes 
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/512e62f9-ce44-437f-a491-f58f85cb0531)
+después se realiza las correcciones por ejemplo:
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/b38c403c-3bb5-493e-85f0-c7fbdf2b9947)
+
+
+
+
 
 
