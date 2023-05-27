@@ -33,6 +33,11 @@ antes:
 después se realiza las correcciones por ejemplo:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/b38c403c-3bb5-493e-85f0-c7fbdf2b9947)
 
+Utilizando la aplicacion de google se obtienes resultados como estos 
+
+
+![screenshot_moviles_g13_2023-05-26-21_02_10](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/1e4e5d15-b432-4ac1-95ae-5c6755594d35)
+![WhatsApp Image 2023-05-26 at 9 06 46 PM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/9dfcb2a4-0740-4320-83b7-5a0f88a9a7d8)
 
 
 
