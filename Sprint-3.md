@@ -67,12 +67,9 @@ Esta etiqueta permite la lectura de los elementos durante el uso del Talkback a 
 ***
 
 Album layout
-
-<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 8 57 51 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/0b7eeb27-a88a-4fdc-aca3-1931c20f243d">
-
-<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 03 49 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/08e2f1b4-9b1f-4acf-b342-326918302ff2">
-
+<img width="677" alt="Captura de pantalla 2023-05-28 a la(s) 9 31 15 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/27f06db3-068b-4fc5-9133-464dc755dd09">
 <img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 03 55 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/c464c758-f954-4932-b127-69b2bab33972">
+<img width="669" alt="Captura de pantalla 2023-05-28 a la(s) 9 31 47 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/fac37fdb-2079-423d-ac41-fa9501632341">
 
 ***
 
@@ -83,9 +80,7 @@ Artist layout
 
 ***
 Las descripciones son agregadas en los idiomas soportados por la aplicación.
-
-<img width="800" alt="Captura de pantalla 2023-05-28 a la(s) 9 01 32 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3517ba6d-93dd-453a-afad-09d432a88108">
-
+<img width="1360" alt="Captura de pantalla 2023-05-28 a la(s) 9 32 28 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/00f4df25-2478-4eb8-ad32-88634cff4c62">
 
 
 # Internacionalización
