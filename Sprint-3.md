@@ -80,9 +80,19 @@ Adjunto evidencias de el ajuste realizado manualmente.
 
 ![WhatsApp Image 2023-05-28 at 7 45 05 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/ab5f2fb2-37e6-4026-888b-f2eead83ef03)
 ![WhatsApp Image 2023-05-28 at 7 45 04 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/98e8fbe8-c06c-433d-bb8d-ea5483ff9565)
+![WhatsApp Image 2023-05-28 at 7 58 03 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/2ef0b414-7126-4c34-aa82-bdf07f76c957)
+![WhatsApp Image 2023-05-28 at 7 45 06 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/2817094a-e3a0-4fb4-bcc4-09b5621592bd)
+![WhatsApp Image 2023-05-28 at 7 45 04 AM (1)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/87caf6e0-16cf-4885-97d4-60dedf0a8ffc)
+![WhatsApp Image 2023-05-28 at 7 45 05 AM (1)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/bdd8ce9c-831f-4eaa-b3b2-7bd7fb670f51)
+
+
 
 ### IDIOMA ESPAÑOL
 
 ![WhatsApp Image 2023-05-28 at 7 46 32 AM (1)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/069023e3-07e0-4a6b-9ff4-d66ae7f5a60f)
 ![WhatsApp Image 2023-05-28 at 7 46 32 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/7e825bbf-7f4a-4cc7-b4f4-35f645c2d850)
+![WhatsApp Image 2023-05-28 at 7 58 04 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/7cd48688-1c41-4edc-abdb-3f9fb7046694)
+![WhatsApp Image 2023-05-28 at 7 46 32 AM (3)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/5be45d63-5871-4f7c-aa85-e9f1e1ac7cfd)
+![WhatsApp Image 2023-05-28 at 7 46 32 AM (2)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/f5d74413-fa5f-43ca-8f37-cce8f6a4429d)
+
 
