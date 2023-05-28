@@ -82,7 +82,6 @@ Adjunto evidencias de el ajuste realizado manualmente.
 ![WhatsApp Image 2023-05-28 at 7 45 04 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/98e8fbe8-c06c-433d-bb8d-ea5483ff9565)
 ![WhatsApp Image 2023-05-28 at 7 58 03 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/2ef0b414-7126-4c34-aa82-bdf07f76c957)
 ![WhatsApp Image 2023-05-28 at 7 45 06 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/2817094a-e3a0-4fb4-bcc4-09b5621592bd)
-![WhatsApp Image 2023-05-28 at 7 45 04 AM (1)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/87caf6e0-16cf-4885-97d4-60dedf0a8ffc)
 ![WhatsApp Image 2023-05-28 at 7 45 05 AM (1)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/bdd8ce9c-831f-4eaa-b3b2-7bd7fb670f51)
 
 
