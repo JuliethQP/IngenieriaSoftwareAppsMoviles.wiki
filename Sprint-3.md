@@ -6,11 +6,11 @@ https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EZE
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EUUGHuianyNEj0_qiV_ak64BQdDgZ2OF8OLShBt36ty_jw?e=1SoSTz
 
-### Pruebas de reconocimiento:
+# Pruebas de reconocimiento:
 
 Se realizaron pruebas de reconocimiento por medio de Monkeys con el objetivo de evaluar su estabilidad y detectar posibles fallas o problemas en la aplicación. Se llevaron a cabo, inicialmente pruebas por medio de la consola, con 20 eventos aleatorios en donde se obtuvieron los siguientes resultados:
 
-#### Monkey:
+### Monkey:
 
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/d51748cc-ac71-4f97-a6e0-de94db8e6d01)
 
@@ -29,7 +29,7 @@ Se obtienen los anteriores resultados de rendimiento, en donde se observa que si
 
 En general, se observa que la aplicación realiza todos los eventos de manera exitosa, sin embargo aún puede mejorar su rendimiento y consumos por medio de más optimizaciones como las que se muestran a continuación, para evitar ANRs. 
 
-### Corrutinas 
+# Corrutinas 
 
 Se aplicaron corrutinas a todas las historia de usuario implementadas, sin embargo se muestra un ejemplo de referencia. 
 
@@ -41,7 +41,7 @@ Modificar los llamados a funciones de red
 
 La aplicación de las corrutinas permitió facilitar la composición y secuenciación de tareas asincrónicas, lo que mejoró el flujo de trabajo y evitar bloqueos. Se pueden encadenar tareas de forma sencilla y lógica, asegurando que se ejecuten en el orden adecuado y sin bloquear el hilo principal. Igualmente se gestiona el hilo principal utilizando corrutinas para asegurarse de que las actualizaciones se realicen en el hilo principal de forma segura, evitando bloqueos innecesarios.
 
-### Caching :  Las estructuras permiten optimizar el uso de recursos para representar las colecciones de datos
+# Caching :  Las estructuras permiten optimizar el uso de recursos para representar las colecciones de datos
 
 1. Mejora el rendimiento 
 2. Ahorra recursos 
@@ -51,7 +51,7 @@ Va permitir si no hay conexion a internet se conecte  con los daos de cache para
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/e618c43c-939a-4bf0-b28a-053c509ee93d)
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/7d297aa2-2a3e-4571-adcf-da57a2f0cc24)
 
-### Micro optimizaciones aplicadas
+# Micro optimizaciones aplicadas
 
 Se realiza una inspección y se encuentra los siguiente:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c190a969-463b-44d4-8eb8-fcdffc21c714)
@@ -61,7 +61,7 @@ Se mejoran los ciclos usando menos variables de corta vida: antes
 después:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c55daaba-795c-4597-bfc4-365543bb1255)
 
-### Accesibilidad
+# Accesibilidad
 
 ## Análisis previo
 
@@ -98,8 +98,9 @@ Artist layout
 Las descripciones son agregadas en los idiomas soportados por la aplicación.
 <img width="1360" alt="Captura de pantalla 2023-05-28 a la(s) 9 32 28 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/00f4df25-2478-4eb8-ad32-88634cff4c62">
 
+Se aseguró que todos los elementos visuales de la interfaz de usuario estuvieran adecuadamente etiquetados para que los lectores de pantalla pudieran leerlos correctamente. Se proporcionó entonces textos alternativos para imágenes, etiquetas descriptivas para botones y campos de entrada, y etiquetas claras para títulos y encabezados, lo cual entonces contribuye a la mejora de la accesibilidad de la aplicación. 
 
-### Internacionalización
+# Internacionalización
 
 ## Aplicación de IBM WATSON
 La aplicación no pudo ser establecida con el tutoríal, debido a que los insumos del mismo son incorrectos y se encuentra desactualizada la URL correcta para la ejecución del mismo, agradecemos el tutoríal sea modificado.
