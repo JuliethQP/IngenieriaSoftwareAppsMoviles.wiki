@@ -161,6 +161,8 @@ De acuerdo a los recursos dados se desarrollan pruebas automatizadas, a través 
 
 ## Resultados de las pruebas:
 
+| Prueba | Enlace |
+|-- | -- | 
 | Pruebas manuales | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Escenarios-de-pruebas |
 | Pruebas e2e | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-2#pruebas-realizadas-con-espresso |
 | Pruebas de reconocimiento | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-3#pruebas-de-reconocimiento |
