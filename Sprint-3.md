@@ -25,15 +25,24 @@ Durante las pruebas, se ejecutaron diferentes escenarios utilizando el Monkey Te
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/e88da505-caa0-4172-b55a-313768adcdb6)
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/3463ef3b-41d5-469c-af16-3bc54a9387aa)
 
+Se obtienen los anteriores resultados de rendimiento, en donde se observa que si un usuario realiza una acción en la aplicación, como tocar un botón, y la latencia de entrada es del 12%, significa que la respuesta completa de la aplicación, que incluye la aparición de elementos en la pantalla u otras indicaciones visuales, demora alrededor del 12% del tiempo total desde que se realiza el toque inicial hasta que se completa la respuesta.
+
+En general, se observa que la aplicación realiza todos los eventos de manera exitosa, sin embargo aún puede mejorar su rendimiento y consumos por medio de más optimizaciones como las que se muestran a continuación, para evitar ANRs. 
 
 ### Corrutinas 
+
+Se aplicaron corrutinas a todas las historia de usuario implementadas, sin embargo se muestra un ejemplo de referencia. 
+
 #### HU13
 Modificar los callbacks por código secuencial
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/89b31f2e-cba9-47da-9db7-a2bab97e3dd1)
 Modificar los llamados a funciones de red
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/3fd713ba-2199-4b8e-a2e4-5dd9a46f1cc6)
 
+La aplicación de las corrutinas permitió facilitar la composición y secuenciación de tareas asincrónicas, lo que mejoró el flujo de trabajo y evitar bloqueos. Se pueden encadenar tareas de forma sencilla y lógica, asegurando que se ejecuten en el orden adecuado y sin bloquear el hilo principal. Igualmente se gestiona el hilo principal utilizando corrutinas para asegurarse de que las actualizaciones se realicen en el hilo principal de forma segura, evitando bloqueos innecesarios.
+
 ### Caching :  Las estructuras permiten optimizar el uso de recursos para representar las colecciones de datos
+
 1. Mejora el rendimiento 
 2. Ahorra recursos 
 3. permite trabajar sin conexión
@@ -43,6 +52,7 @@ Va permitir si no hay conexion a internet se conecte  con los daos de cache para
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/7d297aa2-2a3e-4571-adcf-da57a2f0cc24)
 
 ### Micro optimizaciones aplicadas
+
 Se realiza una inspección y se encuentra los siguiente:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c190a969-463b-44d4-8eb8-fcdffc21c714)
 
@@ -51,7 +61,7 @@ Se mejoran los ciclos usando menos variables de corta vida: antes
 después:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c55daaba-795c-4597-bfc4-365543bb1255)
 
-# Accesibilidad
+### Accesibilidad
 
 ## Análisis previo
 
@@ -89,7 +99,7 @@ Las descripciones son agregadas en los idiomas soportados por la aplicación.
 <img width="1360" alt="Captura de pantalla 2023-05-28 a la(s) 9 32 28 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/00f4df25-2478-4eb8-ad32-88634cff4c62">
 
 
-# Internacionalización
+### Internacionalización
 
 ## Aplicación de IBM WATSON
 La aplicación no pudo ser establecida con el tutoríal, debido a que los insumos del mismo son incorrectos y se encuentra desactualizada la URL correcta para la ejecución del mismo, agradecemos el tutoríal sea modificado.
