@@ -45,7 +45,7 @@ Se mejoran los ciclos usando menos variables de corta vida: antes
 después:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/c55daaba-795c-4597-bfc4-365543bb1255)
 
-### Accesibilidad
+# Accesibilidad
 antes:
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/512e62f9-ce44-437f-a491-f58f85cb0531)
 después se realiza las correcciones por ejemplo:
@@ -53,9 +53,16 @@ después se realiza las correcciones por ejemplo:
 
 Utilizando la aplicacion de google se obtienes resultados como estos 
 
-
 ![screenshot_moviles_g13_2023-05-26-21_02_10](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/1e4e5d15-b432-4ac1-95ae-5c6755594d35)
 ![WhatsApp Image 2023-05-26 at 9 06 46 PM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/9dfcb2a4-0740-4320-83b7-5a0f88a9a7d8)
+
+### Ajustes aplicados
+
+### Agregar content description
+Esta etiqueta permite la lectura de los elementos durante el uso del Talkback a fin de brindar una mejor experiencia en el uso de la misma.
+
+<img width="582" alt="Captura de pantalla 2023-05-28 a la(s) 8 57 51 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/0b7eeb27-a88a-4fdc-aca3-1931c20f243d">
+
 
 # Internacionalización
 
