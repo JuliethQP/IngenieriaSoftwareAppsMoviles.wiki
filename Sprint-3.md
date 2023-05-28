@@ -102,6 +102,22 @@ Las descripciones son agregadas en los idiomas soportados por la aplicación.
 
 Se aseguró que todos los elementos visuales de la interfaz de usuario estuvieran adecuadamente etiquetados para que los lectores de pantalla pudieran leerlos correctamente. Se proporcionó entonces textos alternativos para imágenes, etiquetas descriptivas para botones y campos de entrada, y etiquetas claras para títulos y encabezados, lo cual entonces contribuye a la mejora de la accesibilidad de la aplicación. 
 
+
+### Mejoras en diseño
+Con la herramienta de google se detectan varios ajustes a realizar en el diseño de la aplicación, para los cuales se realizan los siguientes ajustes:
+
+Uso de tamaños relativos para tener evitar el uso de tamaños fijos.
+
+<img width="600" alt="Captura de pantalla 2023-05-28 a la(s) 11 06 28 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/71d7e037-ada0-4af7-bdb5-ba1cc3bac929">
+
+Aumento en el tamaño de los elementos clickeables, según recomendación de google.
+
+<img width="450" alt="Captura de pantalla 2023-05-28 a la(s) 11 06 17 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/333a9fef-0af4-44be-8f95-58d7fcec7aa4">
+
+Cambio en el color principal de la aplicación, a fin de apoyar una relación de contraste más alto..
+<img width="600" alt="Captura de pantalla 2023-05-28 a la(s) 11 11 01 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/d39ad306-aa0c-4bf6-96e7-38e1fb6e4343">
+
+
 # Internacionalización
 
 ## Aplicación de IBM WATSON
