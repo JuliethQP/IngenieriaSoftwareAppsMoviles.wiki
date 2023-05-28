@@ -136,6 +136,7 @@ Sin embargo, gracias a la investigación realizada por el equipo, el proceso se 
 Adjunto evidencias de el ajuste realizado manualmente.
 <img width="267" alt="Captura de pantalla 2023-05-28 a la(s) 7 52 55 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/ee2321cf-c004-4c3d-afcf-e79da76c9888">
 
+Al aplicar estos ajustes en la aplicación se paso a disponer únicamente de una sugerencia, en cada una de las tres visuales de menú, la cual es desestimada por favorecer el diseño proyectado para la aplicación y se relaciona al tamaño del contenedor en donde se encuentran los botones, siendo así se logró una reducción de 20 sugerencias aproximadamente.
 
 ### LANGUAGUE ENGLISH
 
