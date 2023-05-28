@@ -11,6 +11,8 @@ Se seleccionaron 6 escenarios para realizar pruebas para el Sprint 1
 |7| HU05 | Botón de Coleccionistas redirige a su listado: Ingresar a la aplicación, clic en botón Visitantes, clic en coleccionistas, redirección exitosa al listado de coleccionistas. | Positivo |
 |8| HU05 | Flecha de atrás redirige correctamente: Ingresar a la aplicación, clic en botón Visitantes, clic en coleccionistas, redirección exitosa al listado de coleccionistas, clic en flecha atrás, redirige a pantalla principal de visitante, clic en fecha de atrás, redirige a pantalla principal | Positivo |
 |9| HU07 | Botón de Coleccionista redirige a su pantalla: Ingresar a la aplicación, clic en botón Coleccionista, redirección exitosa a la pantalla principal de coleccionista | Positivo |
+|10| HU13 | Botón de crear premio redirige a la pantalla de crear premio: Ingresar a la aplicación, clic en botón Coleccionista, clic en el botón crear premio | Positivo |
+|11| HU13 | Botón de crear premio redirige a la pantalla de crear premio - permite crear premio: Ingresar a la aplicación, clic en botón Coleccionista, clic en el botón crear premio, ingreso nombre, descripción y organización y se observa el resultado en postman al obtener todos los premios| Positivo |
 
 ## Pruebas manuales
 
