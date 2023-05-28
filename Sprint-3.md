@@ -8,12 +8,18 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EUU
 
 ### Pruebas de reconocimiento:
 
+Se realizaron pruebas de reconocimiento por medio de Monkeys con el objetivo de evaluar su estabilidad y detectar posibles fallas o problemas en la aplicación. Se llevaron a cabo, inicialmente pruebas por medio de la consola, con 20 eventos aleatorios en donde se obtuvieron los siguientes resultados:
+
 #### Monkey:
 
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/d51748cc-ac71-4f97-a6e0-de94db8e6d01)
 
-Con Firebase:
+Después de realizaron pruebas aleatorias por medio de Firebase, en dónde se obtuvieron los siguientes resultados: 
+
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/4a0e6c5d-5393-4fb0-aa51-e418971b75ce)
+
+Durante las pruebas, se ejecutaron diferentes escenarios utilizando el Monkey Testing, principalmente toques aleatorios en la pantalla, desplazamientos, presión de botones e ingreso de texto, teniendo entonces 108 acciones realizadas en la aplicación por la navegación de las diferentes pantallas.  
+
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/c6bde6f1-1fd9-47a1-9e46-cc2155449cd4)
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/63fedb3a-db6b-4693-bc7e-3169014cb251)
 ![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/e88da505-caa0-4172-b55a-313768adcdb6)
