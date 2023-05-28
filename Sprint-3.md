@@ -1,8 +1,24 @@
+### Weekly y Bitácora Semana 8:
+
 ### Weekly y Bitácora Semana 7: 
 
 https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EZERgTKOfAZDtzyZOPiiBkMBzYtXE0LCvoUZgK7kqvyuHw?e=Rb26SB
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EUUGHuianyNEj0_qiV_ak64BQdDgZ2OF8OLShBt36ty_jw?e=1SoSTz
+
+### Pruebas de reconocimiento:
+
+#### Monkey:
+
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/d51748cc-ac71-4f97-a6e0-de94db8e6d01)
+
+Con Firebase:
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/4a0e6c5d-5393-4fb0-aa51-e418971b75ce)
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/c6bde6f1-1fd9-47a1-9e46-cc2155449cd4)
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/63fedb3a-db6b-4693-bc7e-3169014cb251)
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/e88da505-caa0-4172-b55a-313768adcdb6)
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/3463ef3b-41d5-469c-af16-3bc54a9387aa)
+
 
 ### Corrutinas 
 #### HU13
