@@ -101,6 +101,8 @@ Realizar pruebas exploratorias manuales y automatizadas sobre la totalidad de la
 * Ejecutar pruebas automatizadas en la interfaz gráfica de usuario. 
 * Validar los requerimientos funcionales con base a las historias de usuario definidas en el backlog. 
 * Detectar defectos de forma manual en la aplicación. 
+* Ejecutar pruebas aleatorias automatizadas en la interfaz gráfica de usuario.  
+* Ejecutar pruebas de accesibilidad sobre la aplicación para realizar mejoras en esta.
 
 #### 2.2. Duración de la iteración de pruebas : 
 
@@ -110,8 +112,10 @@ Realizar pruebas exploratorias manuales y automatizadas sobre la totalidad de la
 |1 | Pruebas e2e con Espresso. | 8 horas. | Semana # 4. | 2 horas hombre para cada uno de los testers.|
 |2 | Pruebas manuales.  | 2 horas | Semana # 6 | 0.5 horas hombre para cada uno de los testers.|
 |2 | Pruebas e2e con Espresso.  | 8 horas | Semana # 6 | 2 horas hombre para cada uno de los testers.|
-|3 | Pruebas manuales. | 2 horas | Semana # 8 | 0.5 horas hombre para cada uno de los testers.|
-|3| Pruebas e2e con Espresso. | 8 horas | Semana # 8 | 2 horas hombre para cada uno de los testers.|
+|3 | Pruebas manuales. | 1 hora | Semana # 7 | 0.25 horas hombre para cada uno de los testers.|
+|3| Pruebas e2e con Espresso. | 7 horas | Semana # 8 | 1.75 horas hombre para cada uno de los testers.|
+|3| Pruebas de reconocimiento aleatorias con Monkeys | 1 hora | Semana # 8 | 0.25 horas hombre para cada uno de los testers |
+|3| Pruebas de accesibilidad | 1 hora | Semana # 8 | 0.25 horas hombre para cada uno de los testers |
 
 #### 2.3. Presupuesto de las pruebas:
 
@@ -128,6 +132,8 @@ Se cuenta con 4 máquinas destinadas para realizar las pruebas, las cuales cuent
 Herramientas usadas para realizar pruebas: 
 
 * Espresso Versión 2.2.1
+* Firebase/Testlab
+* AccesibilityScanner
 
 #### 2.4 TNT 
 
@@ -138,6 +144,10 @@ Herramientas usadas para realizar pruebas:
 |Aceptación | Funcionales | Manuales | Validar los requerimientos funcionales con base a las historias de usuario. | 
 | Sistema  | Positivas | Pruebas e2e automatizadas con Espresso. | Llevar a cabo pruebas de extremo a extremo para funcionalidades de la aplicación.| 
 | Sistema  | Funcionales | Pruebas e2e automatizadas con Espresso. | Llevar a cabo pruebas de extremo a extremo para funcionalidades de la aplicación.| 
+| Sistema | Positivas | Pruebas de reconocimiento aleatorias con Monkey. | Ejecutar pruebas aleatorias automatizadas en la interfaz gráfica de usuario.| 
+| Sistema | Negativas | Pruebas de reconocimiento aleatorias con Monkey. | Ejecutar pruebas aleatorias automatizadas en la interfaz gráfica de usuario.|
+| Sistema | Caja Negra | Pruebas de reconocimiento aleatorias con Monkey. | Ejecutar pruebas aleatorias automatizadas en la interfaz gráfica de usuario.|
+| Sistema | Funcionales | Pruebas de accesibilidad con AccesibilityScanner | Ejecutar pruebas de accesibilidad sobre la aplicación para realizar mejoras en esta.|
 
 #### Distribución de esfuerzo: 
 
@@ -145,7 +155,7 @@ El modelo que se seleccionara para la distribución de esfuerzos es la pirámide
 
 ![image](https://user-images.githubusercontent.com/54257496/233883577-2dcd0404-2802-4c5d-861c-dc8ed11f5747.png)
 
-De acuerdo a los recursos dados se desarrollan pruebas automatizadas, a través de las herramientas 	mencionadas anteriormente y pruebas exploratorias manuales, como se muestra en el diagrama de Gantt a continuación: 
+De acuerdo a los recursos dados se desarrollan pruebas automatizadas, a través de las herramientas mencionadas anteriormente y pruebas exploratorias manuales, como se muestra en el diagrama de Gantt a continuación: 
 
 ![image](https://user-images.githubusercontent.com/54257496/233884521-93687122-3d2a-4fa2-9a52-709ec09855c4.png)
 
