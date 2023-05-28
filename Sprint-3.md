@@ -78,6 +78,11 @@ Adjunto evidencias de el ajuste realizado manualmente.
 
 ### LANGUAGUE ENGLISH
 
+![WhatsApp Image 2023-05-28 at 7 45 05 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/ab5f2fb2-37e6-4026-888b-f2eead83ef03)
+![WhatsApp Image 2023-05-28 at 7 45 04 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/98e8fbe8-c06c-433d-bb8d-ea5483ff9565)
+
 ### IDIOMA ESPAÑOL
 
+![WhatsApp Image 2023-05-28 at 7 46 32 AM (1)](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/069023e3-07e0-4a6b-9ff4-d66ae7f5a60f)
+![WhatsApp Image 2023-05-28 at 7 46 32 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/7e825bbf-7f4a-4cc7-b4f4-35f645c2d850)
 
