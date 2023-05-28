@@ -77,9 +77,9 @@ Album layout
 ***
 
 Artist layout
-
-<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 10 05 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/23be9c11-b051-49c1-abb9-69d88b9a94c8">
-
+<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 28 16 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/7101adb1-d8cc-4afa-8a51-adc1069a4484">
+<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 28 53 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/2bca0f9f-c411-4c76-aadf-1ab73abdfe37">
+<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 29 18 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/81c8dd09-32aa-4533-a651-045e65ca8722">
 
 ***
 Las descripciones son agregadas en los idiomas soportados por la aplicación.
