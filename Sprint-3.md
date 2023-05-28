@@ -61,10 +61,12 @@ Utilizando la aplicacion de google se obtienes resultados como estos
 ### Agregar content description
 Esta etiqueta permite la lectura de los elementos durante el uso del Talkback a fin de brindar una mejor experiencia en el uso de la misma.
 
-<img width="582" alt="Captura de pantalla 2023-05-28 a la(s) 8 57 51 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/0b7eeb27-a88a-4fdc-aca3-1931c20f243d">
+<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 8 57 51 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/0b7eeb27-a88a-4fdc-aca3-1931c20f243d">
+<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 01 32 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/455d5fb6-9c43-45a7-b127-a7360ad04704">
+<img width="500" alt="Captura de pantalla 2023-05-28 a la(s) 9 03 55 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/c464c758-f954-4932-b127-69b2bab33972">
 
 Las descripciones son agregadas en los idiomas soportados por la aplicación.
-<img width="1337" alt="Captura de pantalla 2023-05-28 a la(s) 9 01 32 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3517ba6d-93dd-453a-afad-09d432a88108">
+<img width="800" alt="Captura de pantalla 2023-05-28 a la(s) 9 01 32 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3517ba6d-93dd-453a-afad-09d432a88108">
 
 
 
