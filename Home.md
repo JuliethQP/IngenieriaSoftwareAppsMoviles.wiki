@@ -7,6 +7,10 @@
 |Crhistian Mauricio Suárez Garnica | c.suarezg@uniandes.edu.co |
 |Julieth Quinchia | j.quinchia@uniandes.edu.co|
 
+## RELEASE FINAL
+![Captura de pantalla 2023-05-28 a la(s) 11 42 10 a m](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3d3b5a40-92b3-4ac5-85f8-a89dc9c0b756)
+
+
 ### Weekly y Bitácora Semana 7: 
 
 https://uniandes-my.sharepoint.com/:b:/g/personal/m_guapacha_uniandes_edu_co/EZERgTKOfAZDtzyZOPiiBkMBzYtXE0LCvoUZgK7kqvyuHw?e=Rb26SB
@@ -36,5 +40,3 @@ https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-1#weekly-
 ### Api heroku
 https://back-vynils-group-13.herokuapp.com
 
-## RELEASE FINAL
-![Captura de pantalla 2023-05-28 a la(s) 11 42 10 a m](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/3d3b5a40-92b3-4ac5-85f8-a89dc9c0b756)
