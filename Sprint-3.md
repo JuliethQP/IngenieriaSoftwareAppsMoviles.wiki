@@ -57,7 +57,7 @@ Utilizando la aplicacion de google se obtienes resultados como estos
 ![screenshot_moviles_g13_2023-05-26-21_02_10](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/1e4e5d15-b432-4ac1-95ae-5c6755594d35)
 ![WhatsApp Image 2023-05-26 at 9 06 46 PM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/60898371/9dfcb2a4-0740-4320-83b7-5a0f88a9a7d8)
 
-### Internacionalización
+# Internacionalización
 
 ## Aplicación de IBM WATSON
 La aplicación no pudo ser establecida con el tutoríal, debido a que los insumos del mismo son incorrectos y se encuentra desactualizada la URL correcta para la ejecución del mismo, agradecemos el tutoríal sea modificado.
@@ -76,8 +76,8 @@ Adjunto evidencias de el ajuste realizado manualmente.
 <img width="267" alt="Captura de pantalla 2023-05-28 a la(s) 7 52 55 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/ee2321cf-c004-4c3d-afcf-e79da76c9888">
 
 
-## LANGUAGUE ENGLISH
+### LANGUAGUE ENGLISH
 
-## IDIOMA ESPAÑOL
+### IDIOMA ESPAÑOL
 
 
