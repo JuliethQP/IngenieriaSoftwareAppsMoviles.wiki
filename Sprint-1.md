@@ -157,7 +157,14 @@ El modelo que se seleccionara para la distribución de esfuerzos es la pirámide
 
 De acuerdo a los recursos dados se desarrollan pruebas automatizadas, a través de las herramientas mencionadas anteriormente y pruebas exploratorias manuales, como se muestra en el diagrama de Gantt a continuación: 
 
-![image](https://user-images.githubusercontent.com/54257496/233884521-93687122-3d2a-4fa2-9a52-709ec09855c4.png)
+![image](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/54257496/8e948f9f-ae6e-4ebe-85bb-3b6aff433f51)
+
+## Resultados de las pruebas:
+
+| Pruebas manuales | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Escenarios-de-pruebas |
+| Pruebas e2e | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-2#pruebas-realizadas-con-espresso |
+| Pruebas de reconocimiento | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-3#pruebas-de-reconocimiento |
+| Pruebas de accesibilidad | https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/wiki/Sprint-3#accesibilidad |
 
 ## Weekly Meeting Semana 3: 
 
