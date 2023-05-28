@@ -117,8 +117,11 @@ Aumento en el tamaño de los elementos clickeables, según recomendación de goo
 Cambio en el color principal de la aplicación, a fin de apoyar una relación de contraste más alto..
 <img width="600" alt="Captura de pantalla 2023-05-28 a la(s) 11 11 01 a m" src="https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/d39ad306-aa0c-4bf6-96e7-38e1fb6e4343">
 
-Al aplicar estos ajustes en la aplicación se paso a disponer únicamente de una sugerencia, en cada una de las tres visuales de menú (3 sugerencias), la cual es desestimada por favorecer el diseño proyectado para la aplicación y se relaciona al tamaño del contenedor en donde se encuentran los botones, siendo así se logró una reducción de 20 sugerencias aproximadamente.
+Finalmente, la ultima sugerencia consistía en afectar el contenedor en donde se encontraban los botones en los diferentes home's, al realizar el ajuste sugerido se obtenía el siguiente resultado.
 
+![WhatsApp Image 2023-05-28 at 11 18 39 AM](https://github.com/JuliethQP/IngenieriaSoftwareAppsMoviles/assets/111661828/658fc618-49af-4802-87c0-a3ed66b84428)
+
+Es por esto que al aplicar los ajustes en la aplicación se paso a disponer únicamente de una sugerencia, en cada una de las tres visuales de menú (3 sugerencias), la cual es desestimada por favorecer el diseño proyectado para la aplicación, el cual se encuentra basado en las tendencias actuales de a industria, siendo así se logró una reducción de 20 sugerencias aproximadamente.
 
 # Internacionalización
 
